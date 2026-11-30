@@ -70,3 +70,14 @@ https://capsule-render.vercel.app/api?type=waving&color=0:E0FF00,100:FF00F5&heig
 Show this image
 
 </div> ```
+
+## Repository checks and generated files
+
+GitHub Actions runs the settlement regression tests and TypeScript build from
+`src/backend`, plus the root Vite application's production build. The workflow
+uses the repository's actual folders and package scripts. It performs checks
+without deployment credentials; production deployment remains configured with
+your hosting provider.
+
+The separate `src/frontend` Next.js project remains available in source. Its
+generated `.next` cache is excluded from Git and recreated by its build command.
