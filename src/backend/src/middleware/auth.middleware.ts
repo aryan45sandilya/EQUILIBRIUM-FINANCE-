@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
 import { AppError } from './errorHandler';
-import { findOrCreateUser } from '../services/auth.service';
+import { findOrCreateUser } from '../services/auth.service.ts';
 
 declare global {
   namespace Express {

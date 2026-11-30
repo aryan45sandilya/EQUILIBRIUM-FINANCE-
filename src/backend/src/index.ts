@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import http from 'http';
 import app from './app';
-import { initSocket } from './socket';
+import { initSocket } from './socket/index';
 import { supabase } from './lib/supabase';
 import logger from './lib/logger';
 

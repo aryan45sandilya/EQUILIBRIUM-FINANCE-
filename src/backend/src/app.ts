@@ -9,14 +9,14 @@ import rateLimit from 'express-rate-limit';
 import { errorHandler } from './middleware/errorHandler';
 import { notFound } from './middleware/notFound';
 
-import authRoutes from './routes/auth.routes';
-import userRoutes from './routes/user.routes';
-import groupRoutes from './routes/group.routes';
-import expenseRoutes from './routes/expense.routes';
-import settlementRoutes from './routes/settlement.routes';
-import notificationRoutes from './routes/notification.routes';
-import uploadRoutes from './routes/upload.routes';
-import analyticsRoutes from './routes/analytics.routes';
+import authRoutes from './routes/auth.routes.ts';
+import userRoutes from './routes/user.routes.ts';
+import groupRoutes from './routes/group.routes.ts';
+import expenseRoutes from './routes/expense.routes.ts';
+import settlementRoutes from './routes/settlement.routes.ts';
+import notificationRoutes from './routes/notification.routes.ts';
+import uploadRoutes from './routes/upload.routes.ts';
+import analyticsRoutes from './routes/analytics.routes.ts';
 
 const app = express();
 

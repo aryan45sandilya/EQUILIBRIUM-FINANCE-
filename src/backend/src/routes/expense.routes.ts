@@ -1,6 +1,6 @@
 import { Router } from 'express';
-import { authenticate } from '../middleware/auth.middleware';
-import * as expenseService from '../services/expense.service';
+import { authenticate } from '../middleware/auth.middleware.ts';
+import * as expenseService from '../services/expense.service.ts';
 import { asyncHandler } from '../utils/asyncHandler';
 
 const router = Router();

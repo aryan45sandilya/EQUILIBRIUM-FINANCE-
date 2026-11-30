@@ -1,5 +1,5 @@
 import { supabase } from '../lib/supabase';
-import { emitToUser } from '../socket';
+import { emitToUser } from '../socket/index';
 
 interface NotificationPayload {
   type: string;

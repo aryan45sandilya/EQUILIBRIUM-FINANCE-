@@ -1,6 +1,6 @@
 import { Router } from 'express';
-import { authenticate } from '../middleware/auth.middleware';
-import * as notifService from '../services/notification.service';
+import { authenticate } from '../middleware/auth.middleware.ts';
+import * as notifService from '../services/notification.service.ts';
 import { asyncHandler } from '../utils/asyncHandler';
 
 const router = Router();

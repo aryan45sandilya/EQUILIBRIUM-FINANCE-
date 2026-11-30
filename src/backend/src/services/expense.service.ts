@@ -1,7 +1,7 @@
 import { supabase } from '../lib/supabase';
 import { AppError } from '../middleware/errorHandler';
-import { emitToGroup } from '../socket';
-import { createNotifications } from './notification.service';
+import { emitToGroup } from '../socket/index';
+import { createNotifications } from './notification.service.ts';
 
 type SplitType = 'EQUAL' | 'PERCENTAGE' | 'EXACT' | 'SHARES';
 

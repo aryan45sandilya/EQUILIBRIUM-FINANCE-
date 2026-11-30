@@ -1,8 +1,8 @@
 import { Router } from 'express';
 import { z } from 'zod';
-import { authenticate } from '../middleware/auth.middleware';
-import { validate } from '../middleware/validate.middleware';
-import * as groupService from '../services/group.service';
+import { authenticate } from '../middleware/auth.middleware.ts';
+import { validate } from '../middleware/validate.middleware.ts';
+import * as groupService from '../services/group.service.ts';
 import { asyncHandler } from '../utils/asyncHandler';
 
 const router = Router();

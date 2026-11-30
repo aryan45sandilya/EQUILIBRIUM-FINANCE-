@@ -8,7 +8,7 @@ const mocks = vi.hoisted(() => ({
 vi.mock('../lib/supabase', () => ({ supabase: { from: mocks.from } }));
 vi.mock('../socket', () => ({ emitToGroup: mocks.emit }));
 
-import { createSettlement, getGroupSettlements } from '../services/settlement.service';
+import { createSettlement, getGroupSettlements } from '../services/settlement.service.ts';
 
 function query(result: { data: unknown; error?: unknown }) {
   return {
