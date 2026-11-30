@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { authenticate } from '../middleware/auth.middleware.ts';
+import { authenticate } from '../middleware/auth.middleware';
 import { supabase } from '../lib/supabase';
 import { asyncHandler } from '../utils/asyncHandler';
 

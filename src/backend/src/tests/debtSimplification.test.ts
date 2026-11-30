@@ -3,7 +3,7 @@ import {
   computeNetBalances,
   simplifyDebts,
   getSimplifiedDebts,
-} from '../services/debtSimplification.service.ts';
+} from '../services/debtSimplification.service';
 
 describe('computeNetBalances', () => {
   it('returns zero balances when no expenses', () => {

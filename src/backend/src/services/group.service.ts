@@ -1,6 +1,6 @@
 import { supabase } from '../lib/supabase';
 import { AppError } from '../middleware/errorHandler';
-import { getSimplifiedDebts } from './debtSimplification.service.ts';
+import { getSimplifiedDebts } from './debtSimplification.service';
 
 export async function createGroup(name: string, description: string | undefined, currency: string, creatorId: string) {
   const { data: group, error } = await supabase

@@ -1,7 +1,7 @@
 import { supabase } from '../lib/supabase';
 import { AppError } from '../middleware/errorHandler';
-import { emitToGroup } from '../socket/index';
-import { assertMember } from './group.service.ts';
+import { emitToGroup } from '../socket';
+import { assertMember } from './group.service';
 
 export async function createSettlement(groupId: string, fromId: string, toId: string, amount: number, notes?: string) {
   if (fromId === toId) throw new AppError('Cannot settle with yourself', 400);
