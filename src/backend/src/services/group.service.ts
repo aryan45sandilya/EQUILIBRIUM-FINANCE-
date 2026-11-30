@@ -114,12 +114,13 @@ export async function getGroupDebts(groupId: string, userId: string) {
   return getSimplifiedDebts([...expensesForAlgo, ...settlementExpenses], membersForAlgo);
 }
 
-async function assertMember(groupId: string, userId: string) {
-  const { data } = await supabase
+export async function assertMember(groupId: string, userId: string) {
+  const { data, error } = await supabase
     .from('group_members')
     .select('id')
     .eq('group_id', groupId)
     .eq('user_id', userId)
-    .single();
+    .maybeSingle();
+  if (error) throw new AppError('Failed to verify group membership', 500);
   if (!data) throw new AppError('Not a group member', 403);
 }
