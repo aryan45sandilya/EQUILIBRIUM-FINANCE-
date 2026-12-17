@@ -85,3 +85,7 @@ generated `.next` cache is excluded from Git and recreated by its build command.
 ## File organization
 
 The full-stack setup guide is in `docs/full-stack-guide.md`, editor settings are in `.vscode/`, and the database seed is beside its schema in `src/backend/prisma/`. Existing frontend and API deployment roots are preserved.
+
+## Walkthrough and local checks
+
+The settlement docs separate suggested transfers from recorded group payments. See the [code walkthrough](docs/settlement-flow.md) and [local verification guide](docs/settlement-flow-checks.md).
