@@ -27,7 +27,7 @@
 |---|---|---|
 | 🏠 | **Group Management** | Create groups, invite by email, manage roles |
 | 💸 | **Flexible Splits** | Equal · Percentage · Exact · Shares |
-| 🧠 | **Debt Simplification** | Greedy Min-Cash-Flow — minimum transactions |
+| 🧠 | **Debt Simplification** | Greedy matching of net debtor and creditor balances |
 | 🔔 | **Real-time Notifications** | Socket.IO — instant alerts |
 | ✅ | **One-click Settlement** | Mark paid, balances update instantly |
 | 📊 | **Spend Analytics** | Category and member breakdown |

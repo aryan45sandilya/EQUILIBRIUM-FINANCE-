@@ -44,7 +44,7 @@ Create expense groups, invite members by email, assign roles
 Equal · Percentage · Exact · Shares
 
 **🧠 Debt Simplification**
-Greedy Min-Cash-Flow — minimum transactions guaranteed
+Greedy transfers based on each member’s net balance. The result is a settlement suggestion.
 
 **🔔 Real-time Notifications**
 Socket.IO — instant alerts on new expenses
