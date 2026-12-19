@@ -52,15 +52,29 @@
 
 ## 🚀 Local Setup
 
+Clone once:
+
 ```bash
 git clone https://github.com/aryan45sandilya/EQUILIBRIUM-FINANCE-.git
-cd EQUILIBRIUM-FINANCE-/src
+```
 
-# Backend
-cd backend && cp .env.example .env && npm install && npm run dev
+In the first terminal, from the clone root, set up the backend. Reuse your `.env` if it exists, and fill in the local service settings before starting the server.
 
-# Frontend (new terminal)
-cd frontend && cp .env.example .env.local && npm install && npm run dev
+```bash
+cd src/backend
+[ -f .env ] || cp .env.example .env
+npm install
+npm run dev
+```
+
+In a second terminal opened at the clone root, start the separate frontend. Set its local service URLs and authentication settings before startup.
+
+```bash
+cd src/frontend
+[ -f .env.local ] || cp .env.example .env.local
+npm install
+npm run dev
+```
 
 
 ## 🧠 Debt Simplification Algorithm
@@ -69,7 +83,7 @@ cd frontend && cp .env.example .env.local && npm install && npm run dev
 https://capsule-render.vercel.app/api?type=waving&color=0:E0FF00,100:FF00F5&height=120&section=footer&text=Built+by+Aryan+Sandilya&fontColor=000000&fontSize=20&fontAlignY=70
 Show this image
 
-</div> ```
+</div>
 
 ## Repository checks and generated files
 
