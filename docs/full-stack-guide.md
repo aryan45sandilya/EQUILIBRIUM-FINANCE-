@@ -235,3 +235,9 @@ npm install && npm run dev
 ![Wave](https://capsule-render.vercel.app/api?type=waving&color=0:E0FF00,100:FF00F5&height=120&section=footer&text=Built+by+Aryan+Sandilya&fontColor=000000&fontSize=20&fontAlignY=70)
 
 </div>
+
+## Trace a recorded settlement
+
+The backend's settlement routes use the authenticated user as the payer and pass the group, recipient and amount to the service. The service records the settlement after validating the users and amount. It emits `settlement:created` to the group after the write succeeds. For debugging, separate the HTTP write from delivery of the live notification.
+
+To follow both paths, read the [settlement routes](../src/backend/src/routes/settlement.routes.ts), [settlement service](../src/backend/src/services/settlement.service.ts), and [frontend socket client](../src/frontend/src/lib/socket.ts).
